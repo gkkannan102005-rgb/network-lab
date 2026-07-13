@@ -1,0 +1,53 @@
+ifconfig
+  114  sudo iftop -i enp2s0
+  115  sudo iftop -i enp2s0
+  116  sudo apt install iftop
+  117  sudo iftop -i enp2s0
+  118  ping 8.8.8.8
+  119  man ping
+  120  ping 10.10.1.76
+  121* 
+  122  ping -c 10.10.1.76
+  123  ping 10.10.1.85
+  124  ping -c 10.10.1.85
+  125  traceroute www.google.com
+  126  mtr www.google.com
+  127  man netstat
+  128  netstat -u
+  129  man netstat
+  130  whois www.google.com
+  131  whois google.com
+  132  nslookout google.com
+  133  sudo apt install nslookout
+  134  nslookup google.com
+  135  sudo nmap -a 10.10.1.75 
+  136  sudo nmap -A 10.10.1.85 
+  137  man nmap
+  138  man nmap
+  139  tcpdump 
+  140* 
+  141  sudo tcpdump
+  142* 
+  143  python3 -m venv jhunt
+  144  sudo apt install python3.10-venv
+  145  python3 -m venv jhunt
+  146* 
+  147  python3.10 -m venv jhunt
+  148  source jhunt/bin/activate
+  149  speedtest-cli
+  150  sudo apt install speedtest-cli
+  151  speedtest-cli
+  152  man nmap
+  153  nmap site
+  154  man nmap
+  155  nmap -script
+  156  nmap script
+  157  nmap --script
+  158  nmap --script "http-*"
+  159  nmap --script "not intrusive"
+  160  nmap --script "default and safe"
+  161  man nano
+  162  ip a
+  163  nc -1 -p 1234
+  164  ip a
+  165  nc -l -p 1234
